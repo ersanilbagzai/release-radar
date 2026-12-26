@@ -1,0 +1,9 @@
+{
+  "name": "release-radar",
+  "version": "0.1.0",
+  "description": "See the newest releases of any public GitHub project on one page.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "start": "node server.js", "test": "node --test" }
+}

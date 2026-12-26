@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release Radar</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <h1>Release Radar</h1>
+  <form id="form">
+    <input id="repo" value="anthropics/claude-code" aria-label="GitHub project, owner/name" spellcheck="false">
+    <button>Show releases</button>
+  </form>
+</header>
+<main>
+  <p id="status" role="status"></p>
+  <ol id="list"></ol>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
